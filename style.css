@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr;
+    grid-template-rows: auto 300px 200px auto;
+    gap: 15px;
+    padding: 15px;
+}
+
+/* ===== GRADIENT COLORS ===== */
+.header, .footer {
+    grid-column: 1 / 4;
+    background: linear-gradient(to right, #8a2be2, #6a5acd);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.sidebar {
+    background: linear-gradient(to bottom right, #00e6c3, #00b3b3);
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 22px;
+    text-align: center;
+    height: 475px;
+}
+
+.content1 {
+    grid-column: 2 / 4;
+    background: linear-gradient(to right, #2196f3, #00b7ff);
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.content2 {
+    grid-column: 2 / 3;
+    background: linear-gradient(to right, #1e90ff, #00aaff);
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.content3 {
+    grid-column: 3 / 4;
+    background: linear-gradient(to right, #1e90ff, #00aaff);
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.footer {
+    background: linear-gradient(to right, #7b68ee, #8a2be2);
+}
